@@ -1,94 +1,154 @@
-*{
-margin: 0%;
-padding: 0%;
-}
-body{
-    background-color: azure;
-    font-family: 'Lato', sans-serif;
-    font-family: 'Roboto', sans-serif;  
-
-}
-.container{
- max-width: 1000px;
- background-color:aqua;
- margin: 0% auto;
- padding: 20px;
-
-}
-.img{
-width:100px;
-height:120px;
-border: 3px white solid;
-border-radius: 50%;
-float: left;
+/* Simple CV page — clean, high-contrast, responsive. Plain CSS, no framework. */
+:root {
+    --bg: #eef2f7;
+    --surface: #ffffff;
+    --text: #1e293b;
+    --muted: #475569;
+    --accent: #0f766e;
+    --accent-dark: #115e59;
+    --border: #dbe3ee;
+    --shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
 }
 
-.write{
-    float: left;
-    padding: 30px;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    line-height: 1.65;
+    padding: 40px 16px 56px;
 }
-h1,h2,h3,h4,h5,h6{
-color: chocolate;
+
+.container {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: clamp(24px, 5vw, 48px);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 6px solid var(--accent);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
 }
-.information{
-    float: right;
-    padding: 30px;
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px 28px;
 }
-.information a{
-    color: chocolate;
+
+.img {
+    width: 112px;
+    height: 112px;
+    object-fit: cover;
+    border: 3px solid var(--accent);
+    border-radius: 50%;
+}
+
+.write h1 {
+    font-family: "Lato", "Roboto", system-ui, sans-serif;
+    font-size: clamp(1.55rem, 4vw, 2.25rem);
+    line-height: 1.2;
+    color: var(--text);
+}
+
+.write h3 {
+    margin-top: 4px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+.information {
+    margin-left: auto;
+    font-size: 0.95rem;
+}
+
+.information p + p {
+    margin-top: 4px;
+}
+
+.information a {
+    color: var(--accent-dark);
+    font-weight: 700;
     text-decoration: none;
-    font-weight: bold;
-    
+    overflow-wrap: anywhere;
 }
-.information a:hover{
+
+.information a:hover,
+.information a:focus-visible {
+    color: var(--accent);
     text-decoration: underline;
-   color:tomato;
-}
-.cleardiv{
-    clear:both;
-}
-hr{
-    border: 3px black solid;
-    width:100%;
-    margin:20px auto ;
-    border-bottom:none;
-    
 }
 
-/*
-main section start.
-*/
-#information{
-
-    
-}
-.sectiondiv{
-
-    margin-bottom: 30px;
-
-}
-.left{
-    width: 30%;
-    float:left;
-    color: chocolate;
-}
-.right{
-    width:70%;
-    float:left;
-    color: chocolate;
-}
-.horigental{
-    
-    border:1px black solid ;
-    border-bottom: none;
-    margin: 30px auto;
-    width: 100%;
-   
-
+.cleardiv {
+    clear: both;
 }
 
+hr {
+    border: 0;
+    border-top: 2px solid var(--border);
+    margin: 28px 0;
+}
 
+.horigental {
+    border-top-width: 1px;
+    margin: 24px 0;
+}
 
+.sectiondiv {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 12px 32px;
+}
 
+.left h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
 
+.right {
+    color: var(--muted);
+}
+
+.right p {
+    color: var(--text);
+    font-weight: 700;
+}
+
+.right ul {
+    padding-left: 20px;
+}
+
+.right li + li {
+    margin-top: 6px;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 20px 10px 40px;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .information {
+        margin-left: 0;
+    }
+
+    .sectiondiv {
+        grid-template-columns: 1fr;
+    }
+}
