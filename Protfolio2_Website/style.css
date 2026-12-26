@@ -379,3 +379,31 @@ footer{
         font-size: 1.6rem;
     }
 }
+
+/* mobile: hero height follows content so PROJECTS never overlaps */
+@media(max-width:820px){
+    .top_section{
+        height: auto;
+        padding-bottom: 48px;
+    }
+    .middle{
+        padding: 24px 16px;
+    }
+    .project_1{
+        width: 100%;
+        max-width: 480px;
+    }
+    .project_1 img{
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    .footer{
+        text-align: center;
+    }
+    .icon_title,
+    .last_icon{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

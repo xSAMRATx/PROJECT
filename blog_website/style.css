@@ -270,23 +270,74 @@ font-weight: 700;
 
 }
 
-/* mobile fixes (PR: polish pass) */
-@media (max-width: 600px){
+/* mobile: stack every section, drop the desktop side margins */
+@media (max-width: 768px){
     nav{
         flex-direction: column;
         gap: 6px;
+        padding: 10px 16px;
     }
     .icon ul{
         gap: 15px;
+        flex-wrap: wrap;
     }
-    .home_logo{
-        width: auto;
-        max-width: 100%;
+    #home1{
+        flex-direction: column;
+        gap: 24px;
+        margin-top: 32px;
+        padding: 0 20px;
+        text-align: center;
+    }
+    .home_h_title h1{
+        font-size: 3.6rem;
     }
     .home_logo img,
     main img,
     .img2{
+        width: 100%;
         max-width: 100%;
+        height: auto;
+    }
+    .long_des{
+        flex-direction: column;
+        align-items: stretch;
+        margin: 40px 16px 32px;
+    }
+    .long_des_p{
+        padding: 24px 20px 8px;
+    }
+    .box{
+        flex-direction: column;
+        gap: 24px;
+        padding: 24px 16px;
+    }
+    .box1 img{
+        width: 100%;
+    }
+    .box1 .vtn{
+        padding: 4px 20px 18px;
+    }
+    .lorem{
+        flex-direction: column;
+        align-items: stretch;
+        margin: 0 16px 40px;
+        gap: 0;
+    }
+    .lorem img{
+        width: 100%;
+        height: auto;
+    }
+    .lorem_des h1{
+        font-size: 2.6rem;
+    }
+    .footer{
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 20px 16px;
+        text-align: center;
+    }
+    .banner{
         height: auto;
     }
 }

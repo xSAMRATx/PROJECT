@@ -333,3 +333,13 @@ cursor: pointer;
         max-width: 350px;
     }
 }
+
+/* mobile: footer in two columns instead of four squeezed ones */
+@media (max-width: 700px){
+    .footer{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px 16px;
+        padding: 24px 20px;
+    }
+}

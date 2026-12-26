@@ -420,3 +420,38 @@ border-radius: 10px;
 
 
 
+
+/* mobile: fluid hero image, two-column menu mosaic, tidy footer */
+@media(max-width:580px){
+    .menu img{
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+    }
+    .enjoy_food{
+        align-items: center;
+        text-align: center;
+    }
+    .enjoy_food h4,
+    .enjoy_food button{
+        margin-left: 0;
+        align-self: center;
+    }
+    .food-items{
+        grid-template-areas:
+        "I1 I2"
+        "I1 I3"
+        "I4 I5"
+        "I6 I7";
+    }
+    .footer{
+        padding: 24px 16px;
+    }
+    .footer1{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .footer input{
+        max-width: 100%;
+    }
+}
