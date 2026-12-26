@@ -594,3 +594,45 @@ padding: 20px 10px 10px 10px;
 
 
 
+
+/* mobile: use the full width instead of narrow centered columns */
+@media(max-width:700px){
+    .row{
+        width: 92%;
+        padding: 0;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .course-head p,
+    .campus p,
+    .footer p{
+        width: 92%;
+    }
+    .campus-stracture{
+        padding: 0 16px;
+    }
+    .campus-pic img{
+        width: 100%;
+        height: auto;
+    }
+    .university{
+        width: 100%;
+        right: 0;
+    }
+    .facilities-col img{
+        height: auto;
+        padding: 16px 0 8px;
+    }
+    .transition{
+        padding: 32px 16px;
+    }
+    .transition-col{
+        width: 100%;
+    }
+    .cta{
+        width: 92%;
+    }
+    .cta h1{
+        width: 90%;
+    }
+}

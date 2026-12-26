@@ -443,4 +443,42 @@ h3{
         left: 2.5%;
         font-size: .85rem;
     }
+    .nav-search{
+        order: 5;
+        flex: 1 1 100%;
+        width: auto;
+    }
+    .hero-section{
+        height: 260px;
+        background-position: 18% center;
+    }
+    .box-model{
+        height: auto;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 16px 12px;
+        box-sizing: border-box;
+    }
+    .box{
+        width: calc(50% - 6px);
+        height: auto;
+        top: 0;
+    }
+    .box:hover{
+        transform: none;
+    }
+    .heading-tag{
+        font-size: 1rem;
+        margin-left: 10px;
+    }
+    .img-box1,.img-box2,.img-box3,.img-box4,
+    .img-box5,.img-box6,.img-box7,.img-box8{
+        height: 150px;
+    }
+    .footer-2nd{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px 12px;
+        padding: 24px 20px;
+    }
 }

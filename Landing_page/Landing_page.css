@@ -403,3 +403,49 @@ margin: 135px auto 0 auto;
         max-width: 75vw;
     }
 }
+
+/* mobile: keep the hero title inside the screen */
+@media(max-width:600px){
+    .top{
+        height: 480px;
+        position: relative;
+    }
+    .title{
+        left: 20px;
+        right: 20px;
+        top: 24px;
+        margin-top: 0;
+    }
+    .title h1{
+        font-size: 1.7rem;
+        line-height: 1.25;
+    }
+    .title h1.role-line{
+        font-size: 1.35rem;
+        max-width: 100%;
+    }
+    .small{
+        font-size: .95rem;
+    }
+    .work{
+        height: auto;
+        padding: 28px 16px;
+        text-align: center;
+    }
+    .work h1{
+        font-size: 1.5rem;
+        line-height: 1.35;
+    }
+    .big{
+        font-size: 2rem;
+    }
+    .contact{
+        height: auto;
+    }
+    .last{
+        width: 100%;
+        margin: 0;
+        padding: 20px 16px;
+        height: auto;
+    }
+}

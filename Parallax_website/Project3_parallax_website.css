@@ -104,3 +104,26 @@
     color: white;
    
 }
+
+/* mobile: smaller captions, wider text, fixed-attachment is janky on phones */
+@media(max-width:600px){
+    .top,.title{
+        height: 480px;
+    }
+    .middle,.last,.title1{
+        height: 360px;
+    }
+    .top,.middle,.last{
+        background-attachment: scroll;
+    }
+    .title h1,.title1 h1{
+        font-size: 1.35rem;
+        letter-spacing: 3px;
+        word-spacing: 5px;
+        text-align: center;
+        margin: 0 16px;
+    }
+    .section-one,.section-two{
+        padding: 36px 20px;
+    }
+}
