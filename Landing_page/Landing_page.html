@@ -3,91 +3,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Landing Page</title>
-    <link rel="stylesheet" href="Landing_page.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Handlee&family=Montserrat&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
-
-    <meta name="description" content="Developer landing page for Md. Abdul Aziz Samrat, Software Engineer.">
+    <title>Md. Abdul Aziz Samrat — Developer Landing Page</title>
+    <meta name="description" content="Developer landing page for Md. Abdul Aziz Samrat, Software Engineer · Laravel Backend &amp; Vue/React Frontend.">
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Landing_page.css">
     <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
     <a class="back-to-gallery" href="../index.html">&larr; All designs</a>
-    <!-- top section -->
-    <div class="top">
-        <div class="title">
-            <h1>Hi,<samp class="small">i am Md. Abdul Aziz Samrat</samp></h1>
-            <h1 class="role-line">Software Engineer · Laravel Backend &amp; Vue/React Frontend</h1>
 
-        </div>
-     
-    </div>
-    <!-- work section -->
-    <div class="work">
-        <h1>work,i can do for <samp class="big">you</samp></h1>
-    </div>
-
-    <!-- box section -->
-    <div class="box">
-
-        <div class="first_box">
-            <div class="box_img">
-                <img src="landing_page_img/mobile.png" alt="app development">
-                <div class="text">
-                    <h3>App development</h3>
-                    <p>I build responsive web and mobile-friendly apps with clean code and simple user flows. From the first idea to a working release, I focus on performance, readable code and features that solve real problems for real users.</p>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="first_box">
-            <div class="box_img">
-                <img loading="lazy" src="landing_page_img/web.png" alt="web development">
-                <div class="text">
-                    <h3>Web development</h3>
-                    <p>I build web applications with PHP and Laravel on the back end and Vue, Nuxt or React on the front end. REST APIs, admin panels, dashboards and third-party integrations, built to be simple and easy to maintain.</p>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="first_box">
-            <div class="box_img">
-                <img loading="lazy" src="landing_page_img/uiux.png" alt="UI/UX design">
-                <div class="text">
-                    <h3>UI/UX design</h3>
-                    <p>I turn ideas into clean, user-friendly interfaces with HTML, CSS, Tailwind and Bootstrap. Every layout is responsive, accessible and consistent, so the product looks good and feels easy to use on any screen size.</p>
-                </div>
+    <header class="hero">
+        <div class="hero-inner">
+            <p class="eyebrow">Hi, I am</p>
+            <h1>Md. Abdul Aziz Samrat</h1>
+            <p class="role">Software Engineer · Laravel Backend &amp; Vue/React Frontend</p>
+            <p class="hero-text">I build clean, reliable web applications with PHP and Laravel on the back end and Vue, Nuxt or React on the front end — simple code, solid business logic, and a smooth experience on every screen.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="https://github.com/xSAMRATx">View GitHub</a>
+                <a class="btn btn-ghost" href="https://www.linkedin.com/in/aziz-samrat">Connect on LinkedIn</a>
             </div>
         </div>
-    </div>
+    </header>
 
-    <!-- contact section -->
+    <main>
+        <section class="services" aria-labelledby="services-title">
+            <p class="section-eyebrow">What I do</p>
+            <h2 id="services-title">Work I can do for you</h2>
+            <div class="cards">
+                <article class="card">
+                    <img src="landing_page_img/web.png" alt="Web development" width="320" height="192">
+                    <div class="card-body">
+                        <h3>Web development</h3>
+                        <p>Web applications with PHP and Laravel on the back end and Vue, Nuxt or React on the front end. REST APIs, admin panels, dashboards and third-party integrations — simple to use and easy to maintain.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img loading="lazy" src="landing_page_img/mobile.png" alt="App development" width="320" height="192">
+                    <div class="card-body">
+                        <h3>App development</h3>
+                        <p>Responsive, mobile-friendly apps with clean code and simple user flows. From the first idea to a working release, I focus on performance and features that solve real problems.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img loading="lazy" src="landing_page_img/uiux.png" alt="UI/UX design" width="320" height="192">
+                    <div class="card-body">
+                        <h3>UI/UX design</h3>
+                        <p>Clean, user-friendly interfaces with HTML, CSS, Tailwind and Bootstrap. Every layout is responsive and consistent, so the product looks good and feels easy on any screen size.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-    <div class="contact">
+        <section class="info" aria-label="Contact and about">
+            <article class="info-card info-contact">
+                <h2>Contact me</h2>
+                <p>Have a project in mind or just want to say hi? The best way to reach me is through GitHub or LinkedIn. I usually reply within a day or two.</p>
+                <a href="https://github.com/xSAMRATx">github.com/xSAMRATx</a>
+            </article>
+            <article class="info-card info-about">
+                <h2>About me</h2>
+                <p>Software Engineer at CSN Bangladesh Ltd. I work with Laravel, Vue/Nuxt and React, and I hold an M.Sc. in Computer Science from Jahangirnagar University.</p>
+                <a href="https://www.linkedin.com/in/aziz-samrat">LinkedIn: Md. Abdul Aziz Samrat</a>
+            </article>
+        </section>
+    </main>
 
-        <div class="contact-me">
-            <h1>Contact Me</h1>
-            <p>Have a project in mind or just want to say hi? The best way to reach me is through GitHub or LinkedIn. I usually reply within a day or two.</p>
-            <br>
-            <a href="https://github.com/xSAMRATx">github.com/xSAMRATx</a>
-        </div>
-        <div class="about-me">
-            <h1>About Me</h1>
-            <p>Software Engineer at CSN Bangladesh Ltd. I work with Laravel, Vue/Nuxt and React, and I hold an M.Sc. in Computer Science from Jahangirnagar University.</p> <br>
-            <a href="https://www.linkedin.com/in/aziz-samrat">LinkedIn: Md. Abdul Aziz Samrat</a>
-        </div>
-    </div>
-
-    <!-- last section -->
-
-    <div class="last">
-        <h1>Project by Md. Abdul Aziz Samrat<span class="love">🤍</span>
-        </h1>
-    </div>
-    
+    <footer class="footer">
+        <p>Project by <strong>Md. Abdul Aziz Samrat</strong></p>
+    </footer>
 </body>
 </html>
